@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .display-type {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.05em;
+    line-height: 0.9;
+  }
+  
+  .display-syne {
+    font-family: 'Syne', 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.03em;
+  }
+
+  .mono-label {
+    font-family: 'Space Mono', 'Courier New', Courier, monospace;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .accent-glow {
+    text-shadow: 0 0 40px rgba(229, 9, 20, 0.45);
+  }
+
+  .accent-glow-subtle {
+    text-shadow: 0 0 20px rgba(229, 9, 20, 0.25);
+  }
+}
+
+/* Custom crisp dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E50914;
+}
